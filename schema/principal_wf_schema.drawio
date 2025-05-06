@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.14">
+  <diagram name="Страница — 1" id="BsNHyb_T2_iqmx8fgNy7">
+    <mxGraphModel dx="1425" dy="766" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-24" value="Prepare" style="text;html=1;fontSize=14;fontStyle=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="510" y="40" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-25" value="&lt;b&gt;Job A&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" parent="1" vertex="1">
+          <mxGeometry x="520" y="79" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-26" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;runs-on: ubuntu-latest&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;&quot;&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;steps:&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;- run: check tag&lt;br&gt;- run: create tag" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;" parent="1" vertex="1">
+          <mxGeometry x="760" y="71.5" width="150" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-27" value="Build" style="text;html=1;fontSize=14;fontStyle=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="505" y="260" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-28" value="needs: [A]&lt;br&gt;output: var1, var2&lt;br&gt;&lt;div&gt;Job B&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" parent="1" vertex="1">
+          <mxGeometry x="380" y="249" width="140" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-29" value="needs: [A]&lt;br&gt;&lt;b&gt;Job C&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" parent="1" vertex="1">
+          <mxGeometry x="650" y="249" width="140" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-30" value="&amp;nbsp;runs-on: ubuntu-latest&lt;br&gt;&amp;nbsp;steps:&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;- uses: docker/metadata-action@v4&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;- uses: qubership/actions@main" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#eeeeee;" parent="1" vertex="1">
+          <mxGeometry x="140" y="164" width="230" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-31" value="&amp;nbsp;runs-on: ubuntu-latest&lt;br&gt;&amp;nbsp;steps:&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;- run: docker build&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- run: docker push&lt;/span&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#eeeeee;" parent="1" vertex="1">
+          <mxGeometry x="850" y="199" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-32" value="Integration &amp;amp; Summary" style="text;html=1;fontSize=14;fontStyle=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="285" y="489.40999999999997" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-33" value="needs: [B, C]&lt;br&gt;&lt;b&gt;Job D&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" parent="1" vertex="1">
+          <mxGeometry x="520" y="439.40999999999997" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-34" value="&amp;nbsp; runs-on: ubuntu-latest&lt;br&gt;&amp;nbsp; steps:&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;- run: integration tests" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#eeeeee;" parent="1" vertex="1">
+          <mxGeometry x="710" y="495.40999999999997" width="160" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-35" value="needs: [D]&lt;br&gt;&lt;b&gt;Job E&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8bcbc;" parent="1" vertex="1">
+          <mxGeometry x="520" y="556.41" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-36" value="&amp;nbsp;runs-on: ubuntu-latest&lt;br&gt;&amp;nbsp;steps:&lt;br&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;- run: generate summary" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#eeeeee;" parent="1" vertex="1">
+          <mxGeometry x="285" y="630" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-25" target="cuGzyA7ZgGPrc_KKPzq0-28" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-38" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-25" target="cuGzyA7ZgGPrc_KKPzq0-29" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-28" target="cuGzyA7ZgGPrc_KKPzq0-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-40" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-29" target="cuGzyA7ZgGPrc_KKPzq0-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-33" target="cuGzyA7ZgGPrc_KKPzq0-35" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-25" target="cuGzyA7ZgGPrc_KKPzq0-26" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;dashPattern=1 4;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-28" target="cuGzyA7ZgGPrc_KKPzq0-30" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-29" target="cuGzyA7ZgGPrc_KKPzq0-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-33" target="cuGzyA7ZgGPrc_KKPzq0-34" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;" parent="1" source="cuGzyA7ZgGPrc_KKPzq0-35" target="cuGzyA7ZgGPrc_KKPzq0-36" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" target="cuGzyA7ZgGPrc_KKPzq0-33" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="270" as="sourcePoint" />
+            <mxPoint x="330" y="491" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="255" y="464" />
+              <mxPoint x="520" y="464" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cuGzyA7ZgGPrc_KKPzq0-59" value="output.result.var1&lt;br&gt;output.result.var2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="cuGzyA7ZgGPrc_KKPzq0-58" vertex="1" connectable="0">
+          <mxGeometry x="-0.3207" y="2" relative="1" as="geometry">
+            <mxPoint x="123" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="67bOSKm9cKYiZqTbcxkF-1" value="Reusable workflow&lt;br&gt;uses: org/repo/.github/workflows/reusable.yml@v1" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;" vertex="1" parent="1">
+          <mxGeometry x="850" y="290" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="67bOSKm9cKYiZqTbcxkF-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="67bOSKm9cKYiZqTbcxkF-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="280" as="sourcePoint" />
+            <mxPoint x="860" y="244" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
