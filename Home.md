@@ -8,6 +8,15 @@
 - **Accelerated Development**: automate build, test, package publishing, and release processes with minimal configuration.
 - **Error Reduction**: standardized workflows help minimize human errors.
 
+---
+
+### About the Architecture
+
+Want to understand how everything fits together?
+Check out the [**CI/CD Workflow Architecture (Reference Model)**](https://github.com/Netcracker/qubership-workflow-hub/wiki/CI-CD-Workflow-Architecture-(Reference-Model)) — a high-level overview of workflows, secrets, tokens, and automation flow used across `Netcracker/*` repositories.
+
+---
+
 ## ⭐ Reusable Workflows
 - **GitHub Release**: automatically create and tag releases.
 - **Docker Publish**: build and publish Docker images.
