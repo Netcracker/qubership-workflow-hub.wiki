@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Work Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
+- [Workflow Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
 - **Standalone Docker Buld**
   - [Dev](Standalone-Docker-Dev)
   - [Release](Standalone-Docker-Release)
