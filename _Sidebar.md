@@ -1,0 +1,9 @@
+- [Home](Home)
+- [Work Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
+- **Standalone Docker Buld**
+  - [Dev](Standalone-Docker-Dev)
+  - [Release](Standalone-Docker-Release)
+- **Maven Central**
+  - [Prepare](Preparing-Java-project-for-Maven-Central)
+  - [Project Setup](Project-configuration-for-Maven-Central)
+- [Secrets and Access Control](Secrets-and-Access-Control)
