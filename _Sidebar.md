@@ -1,9 +1,17 @@
 - [Home](Home)
-- [Workflow Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
+- [Work Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
+- [Secrets and Access Control](Secrets-and-Access-Control)
 - **Standalone Docker Buld**
   - [Dev](Standalone-Docker-Dev)
   - [Release](Standalone-Docker-Release)
 - **Maven Central**
   - [Prepare](Preparing-Java-project-for-Maven-Central)
   - [Project Setup](Project-configuration-for-Maven-Central)
-- [Secrets and Access Control](Secrets-and-Access-Control)
+- **Actions**
+  - [metadata-action](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/metadata-action/README.md)
+  - [docker-action](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/docker-action/README.md)
+  - [tag-action](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/tag-action/README.md)
+  - [upload assets](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/archive-and-upload-assets/README.md)
+  - [package-cleanup](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/container-package-cleanup/README.md)
+  - [pr-assiner](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/pr-assigner/README.md)
+  - [maven-release]()
