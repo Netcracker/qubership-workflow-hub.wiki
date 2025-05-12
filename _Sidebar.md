@@ -14,4 +14,5 @@
   - [upload assets](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/archive-and-upload-assets/README.md)
   - [package-cleanup](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/container-package-cleanup/README.md)
   - [pr-assiner](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/pr-assigner/README.md)
+  - [custon-event](https://github.com/netcracker/qubership-workflow-hub/blob/main/actions/custom-event/README.md)
   - [maven-release]()
