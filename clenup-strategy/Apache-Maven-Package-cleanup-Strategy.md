@@ -1,4 +1,4 @@
-## 2. Version Categorization
+## 1. Version Categorization
 
 ### Snapshot Versions (`1.2.3-SNAPSHOT`)
 - Temporary builds for internal testing.
@@ -8,7 +8,7 @@
 - Stable packages for end users.
 - Retain all versions, or under strict constraints, only the last *N* versions of each major release.
 
-## 3. Retention Policy
+## 2. Retention Policy
 
 | Version Type       | Retention Criteria                                        | Duration / Quantity                     |
 |--------------------|-----------------------------------------------------------|-----------------------------------------|
