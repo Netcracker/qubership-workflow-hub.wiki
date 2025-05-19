@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Work Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
 - [Secrets and Access Control](Secrets-and-Access-Control)
+- [Cleanup Strategy](Cleanup-strategy.md)
 - **Standalone Docker Build**
   - [Dev](Standalone-Docker-Dev)
   - [Release](Standalone-Docker-Release)
