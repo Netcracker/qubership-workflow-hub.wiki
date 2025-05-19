@@ -25,6 +25,8 @@ All CI/CD workflows within our GitHub organization are powered by a consistent s
 | `WORKFLOWS_TOKEN`         | A scoped GitHub token for triggering or managing workflows.            |
 | `SONAR_TOKEN`             | Token used for authenticating with SonarQube during static analysis.   |
 | `GH_RWD_PACKAGE_TOKEN`    | Grants full access (Read/Write/Delete) to GitHub Packages.             |
+| `GH_BUMP_VERSION_APP_ID`  | GitHub Application ID used to bypass branch protection rules in CI     |
+| `GH_BUMP_VERSION_APP_KEY` | GitHub Application key used to bypass branch protection rules in CI    |
 
 ---
 
