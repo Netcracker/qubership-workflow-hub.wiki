@@ -2,8 +2,8 @@
 - [Work Architecture](CI-CD-Workflow-Architecture-(Reference-Model))
 - [Secrets and Access Control](Secrets-and-Access-Control)
 - **Clenup Strategy**
-  - [Apache Maven Package](clenup-strategy/Apache-Maven-Package-cleanup-Strategy)
-  - [Docker Container](clenup-strategy/Apache-Maven-Package-cleanup-Strategy)
+  - [Apache Maven Package]()
+  - [Docker Container]()
 - **Standalone Docker Build**
   - [Dev](Standalone-Docker-Dev)
   - [Release](Standalone-Docker-Release)
